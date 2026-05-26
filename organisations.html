@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- [HEAD TAG WITH TAILWIND CONFIG & CSS AS ABOVE] -->
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Organisations | NHS Interview Success</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { navy: '#1e3a8a', teal: { 600: '#0d9488', 700: '#0f766e' }, softgray: '#f8fafc' }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }</script>
+    <style> html { scroll-behavior: smooth; } .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; } .reveal.active { opacity: 1; transform: translateY(0); } </style>
+</head>
+<body class="bg-softgray text-gray-800 antialiased">
+    <!-- [INCLUDE NAVBAR] -->
+      <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-navy flex items-center gap-2">
+                        <i class="fa-solid fa-heart-pulse text-teal-600"></i> NHS Interview Success
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Home</a>
+                    <a href="coaching.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Coaching</a>
+                    <a href="organisations.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Organisations</a>
+                    <a href="pricing.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Fees</a>
+                    <a href="team.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Team</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Contact</a>
+                    <a href="contact.html" class="bg-teal-600 text-white px-5 py-2 rounded-full hover:bg-teal-700 transition shadow-md">Book Consultation</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-navy focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4">
+            <a href="index.html" class="block px-4 py-2 text-gray-600">Home</a>
+            <a href="coaching.html" class="block px-4 py-2 text-gray-600">Coaching</a>
+            <a href="organisations.html" class="block px-4 py-2 text-gray-600">Organisations</a>
+            <a href="pricing.html" class="block px-4 py-2 text-gray-600">Fees</a>
+            <a href="team.html" class="block px-4 py-2 text-gray-600">Team</a>
+            <a href="contact.html" class="block px-4 py-2 text-gray-600">Contact</a>
+        </div>
+    </nav>
+
+
+    <header class="bg-navy py-16 text-center text-white">
+        <div class="max-w-4xl mx-auto px-4 reveal">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Support & Empower Your Workforce</h1>
+            <p class="text-xl text-blue-100">Bespoke training programmes for Trusts, Care Homes, and Healthcare providers.</p>
+        </div>
+    </header>
+
+    <section class="py-16 bg-white">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+                <div class="reveal">
+                    <h2 class="text-3xl font-bold text-navy mb-6">Our Corporate Offerings</h2>
+                    <div class="space-y-6">
+                        <div class="border-l-4 border-teal-600 pl-4">
+                            <h3 class="text-xl font-bold text-gray-800">Group Coaching Workshops</h3>
+                            <p class="text-gray-600">Interactive sessions covering interview techniques and career mapping.</p>
+                        </div>
+                        <div class="border-l-4 border-teal-600 pl-4">
+                            <h3 class="text-xl font-bold text-gray-800">Leadership Development</h3>
+                            <p class="text-gray-600">Preparing your Band 6s and 7s for management transition.</p>
+                        </div>
+                        <div class="border-l-4 border-teal-600 pl-4">
+                            <h3 class="text-xl font-bold text-gray-800">Resilience Building Workshops</h3>
+                            <p class="text-gray-600"> Equipping staff with tools to manage workplace stress and prevent burnout.</p>
+                        </div>
+                        <div class="border-l-4 border-teal-600 pl-4">
+                            <h3 class="text-xl font-bold text-gray-800">Internal Promotion Preparation</h3>
+                            <p class="text-gray-600">Retain top talent by helping them succeed in internal interviews.</p>
+                        </div>
+                        <div class="border-l-4 border-teal-600 pl-4">
+                            <h3 class="text-xl font-bold text-gray-800">Team Development Programmes</h3>
+                            <p class="text-gray-600">Enhance team cohesion, communication, and aligned NHS values.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="bg-softgray p-8 rounded-3xl reveal delay-200">
+                    <h2 class="text-2xl font-bold text-navy mb-6">Benefits for Your Trust</h2>
+                    <ul class="space-y-4">
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-arrow-trend-up text-teal-600"></i> Improve staff retention</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-dumbbell text-teal-600"></i> Build confidence across bands</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-seedling text-teal-600"></i> Encourage internal growth & succession planning</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-face-smile text-teal-600"></i> Strengthen workforce morale</li>
+                        <li class="flex items-center gap-3"><i class="fa-solid fa-laptop text-teal-600"></i> Flexible online or in-person delivery</li>
+                    </ul>
+                    <div class="mt-8">
+                        <a href="contact.html" class="w-full block text-center bg-teal-600 text-white px-6 py-3 rounded-xl font-semibold hover:bg-teal-700 transition">Enquire for Your Team</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Stats Section -->
+    <section class="py-16 bg-navy text-white text-center">
+        <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8 reveal">
+            <div>
+                <div class="text-5xl font-bold text-teal-400 mb-2">100+</div>
+                <div class="text-lg">Candidates Coached</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold text-teal-400 mb-2">100%</div>
+                <div class="text-lg">NHS-Focused Content</div>
+            </div>
+            <div>
+                <div class="text-5xl font-bold text-teal-400 mb-2">5★</div>
+                <div class="text-lg">Leadership Expertise</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [INCLUDE FOOTER & SCRIPTS] -->
+      <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2"><i class="fa-solid fa-heart-pulse text-teal-500"></i> NHS Interview Success</h4>
+                <p class="text-sm opacity-80">Helping You Secure Your Dream Role in the NHS through expert coaching.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="coaching.html" class="hover:text-teal-400 transition">Career Coaching</a></li>
+                    <li><a href="organisations.html" class="hover:text-teal-400 transition">Organisations</a></li>
+                    <li><a href="pricing.html" class="hover:text-teal-400 transition">Pricing</a></li>
+                    <li><a href="team.html" class="hover:text-teal-400 transition">Our Team</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Contact</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fa-brands fa-whatsapp text-teal-500 mr-2"></i> +44 7442 622755</li>
+                    <li><i class="fa-regular fa-envelope text-teal-500 mr-2"></i> hello@nhsinterviewsuccess.co.uk</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Follow Us</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm opacity-60">
+            &copy; 2026 NHS Interview Success. All rights reserved.
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>

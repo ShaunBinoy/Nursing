@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html lang="en">
+<!-- [HEAD TAG WITH TAILWIND CONFIG & CSS AS ABOVE] -->
+<head>
+    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Contact & Book Consultation | NHS Interview Success</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><script src="https://cdn.tailwindcss.com"></script>
+    <script>tailwind.config = { theme: { extend: { colors: { navy: '#1e3a8a', teal: { 600: '#0d9488', 700: '#0f766e' }, softgray: '#f8fafc' }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }</script>
+    <style> 
+        html { scroll-behavior: smooth; } 
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; } 
+        .reveal.active { opacity: 1; transform: translateY(0); }
+        .faq-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease-out; }
+    </style>
+</head>
+<body class="bg-softgray text-gray-800 antialiased">
+    <!-- [INCLUDE NAVBAR] -->
+      <!-- Navigation -->
+    <nav class="bg-white shadow-sm sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-20">
+                <div class="flex items-center">
+                    <a href="index.html" class="text-2xl font-bold text-navy flex items-center gap-2">
+                        <i class="fa-solid fa-heart-pulse text-teal-600"></i> NHS Interview Success
+                    </a>
+                </div>
+                <div class="hidden md:flex items-center space-x-8">
+                    <a href="index.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Home</a>
+                    <a href="coaching.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Coaching</a>
+                    <a href="organisations.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Organisations</a>
+                    <a href="pricing.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Fees</a>
+                    <a href="team.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Team</a>
+                    <a href="contact.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Contact</a>
+                    <a href="contact.html" class="bg-teal-600 text-white px-5 py-2 rounded-full hover:bg-teal-700 transition shadow-md">Book Consultation</a>
+                </div>
+                <div class="flex items-center md:hidden">
+                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-navy focus:outline-none">
+                        <i class="fa-solid fa-bars text-2xl"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4">
+            <a href="index.html" class="block px-4 py-2 text-gray-600">Home</a>
+            <a href="coaching.html" class="block px-4 py-2 text-gray-600">Coaching</a>
+            <a href="organisations.html" class="block px-4 py-2 text-gray-600">Organisations</a>
+            <a href="pricing.html" class="block px-4 py-2 text-gray-600">Fees</a>
+            <a href="team.html" class="block px-4 py-2 text-gray-600">Team</a>
+            <a href="contact.html" class="block px-4 py-2 text-gray-600">Contact</a>
+        </div>
+    </nav>
+
+
+    <header class="bg-navy py-16 text-center text-white">
+        <div class="max-w-4xl mx-auto px-4 reveal">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Book Your Free Consultation</h1>
+            <p class="text-xl text-blue-100">Get in touch to discuss your career goals or ask us a question.</p>
+        </div>
+    </header>
+
+    <section class="py-16">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+                
+                <!-- Contact Form -->
+                <div class="bg-white p-8 rounded-3xl shadow-lg reveal">
+                    <h2 class="text-2xl font-bold text-navy mb-6">Send a Message</h2>
+                    <form action="#" method="POST" class="space-y-4">
+                        <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Name</label>
+                                <input type="text" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none" required>
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold text-gray-700 mb-1">Phone</label>
+                                <input type="tel" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none">
+                            </div>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-1">Email</label>
+                            <input type="email" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none" required>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-1">Current/Target NHS Band</label>
+                            <select class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none">
+                                <option>Band 2-4</option>
+                                <option>Band 5</option>
+                                <option>Band 6</option>
+                                <option>Band 7</option>
+                                <option>Band 8a+</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-sm font-semibold text-gray-700 mb-1">Message</label>
+                            <textarea rows="4" class="w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-teal-500 outline-none" required></textarea>
+                        </div>
+                        <button type="submit" class="w-full bg-teal-600 text-white font-bold py-3 rounded-xl shadow hover:bg-teal-700 transition">Request Consultation</button>
+                    </form>
+                </div>
+
+                <!-- Contact Info & Map & FAQs -->
+                <div class="space-y-8 reveal delay-200">
+                    <!-- Direct Contact -->
+                    <div class="bg-navy text-white p-8 rounded-3xl shadow-lg">
+                        <h3 class="text-xl font-bold mb-4">Contact Information</h3>
+                        <div class="space-y-4">
+                            <a href="https://wa.me/447442622755" class="flex items-center gap-3 bg-green-500 hover:bg-green-600 text-white px-4 py-3 rounded-xl transition w-full sm:w-auto text-center justify-center sm:justify-start">
+                                <i class="fa-brands fa-whatsapp text-2xl"></i> <span class="font-semibold">Chat on WhatsApp</span>
+                            </a>
+                            <p class="flex items-center gap-3"><i class="fa-solid fa-phone text-teal-400"></i> +44 7442 622755</p>
+                            <p class="flex items-center gap-3"><i class="fa-solid fa-envelope text-teal-400"></i> hello@nhsinterviewsuccess.co.uk</p>
+                        </div>
+                    </div>
+                    
+                    <!-- Map Placeholder -->
+                    <div class="h-48 bg-gray-200 rounded-3xl overflow-hidden relative shadow-inner">
+                        <div class="absolute inset-0 flex items-center justify-center flex-col text-gray-500">
+                            <i class="fa-solid fa-map-location-dot text-4xl mb-2"></i>
+                            <span>Based in the UK - Online Worldwide</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- FAQs -->
+    <section class="py-16 bg-white border-t border-gray-100">
+        <div class="max-w-3xl mx-auto px-4 reveal">
+            <h2 class="text-3xl font-bold text-center text-navy mb-10">Frequently Asked Questions</h2>
+            
+            <div class="space-y-4">
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-bold text-navy bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                        How does coaching work? <i class="fa-solid fa-chevron-down text-teal-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="py-4 text-gray-600">We start with a free 15-minute consultation. If you book, we'll schedule a Zoom session where we review your application, discuss frameworks, and practice mock questions tailored to your target band.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-bold text-navy bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                        Is coaching online? <i class="fa-solid fa-chevron-down text-teal-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="py-4 text-gray-600">Yes, 100% of our individual coaching is conducted via Zoom to accommodate shifts and locations. For corporate workshops, we offer both online and in-person options.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-bold text-navy bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                        Which NHS bands do you support? <i class="fa-solid fa-chevron-down text-teal-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="py-4 text-gray-600">We support all bands from Band 2 Clinical Support Workers up to Band 8a+ Matron and Management roles.</p>
+                    </div>
+                </div>
+
+                <div class="border border-gray-200 rounded-xl overflow-hidden">
+                    <button class="faq-btn w-full px-6 py-4 text-left font-bold text-navy bg-gray-50 hover:bg-gray-100 flex justify-between items-center focus:outline-none">
+                        Do you provide mock interviews? <i class="fa-solid fa-chevron-down text-teal-600 transition-transform"></i>
+                    </button>
+                    <div class="faq-content bg-white px-6">
+                        <p class="py-4 text-gray-600">Absolutely. Mock interviews are a core part of our coaching. We simulate the pressure of a real panel and provide detailed, constructive feedback immediately afterward.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- [INCLUDE FOOTER & SCRIPTS] -->
+      <!-- Footer -->
+    <footer class="bg-gray-900 text-gray-300 py-12">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
+            <div>
+                <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2"><i class="fa-solid fa-heart-pulse text-teal-500"></i> NHS Interview Success</h4>
+                <p class="text-sm opacity-80">Helping You Secure Your Dream Role in the NHS through expert coaching.</p>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Quick Links</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><a href="coaching.html" class="hover:text-teal-400 transition">Career Coaching</a></li>
+                    <li><a href="organisations.html" class="hover:text-teal-400 transition">Organisations</a></li>
+                    <li><a href="pricing.html" class="hover:text-teal-400 transition">Pricing</a></li>
+                    <li><a href="team.html" class="hover:text-teal-400 transition">Our Team</a></li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Contact</h4>
+                <ul class="space-y-2 text-sm">
+                    <li><i class="fa-brands fa-whatsapp text-teal-500 mr-2"></i> +44 7442 622755</li>
+                    <li><i class="fa-regular fa-envelope text-teal-500 mr-2"></i> hello@nhsinterviewsuccess.co.uk</li>
+                </ul>
+            </div>
+            <div>
+                <h4 class="text-white font-semibold mb-4">Follow Us</h4>
+                <div class="flex space-x-4">
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-linkedin-in"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-instagram"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm opacity-60">
+            &copy; 2026 NHS Interview Success. All rights reserved.
+        </div>
+    </footer>
+    <script src="js/main.js"></script>
+</body>
+</html>
