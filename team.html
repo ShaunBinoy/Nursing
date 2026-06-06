@@ -1,29 +1,52 @@
 <!DOCTYPE html>
 <html lang="en">
-<!-- [HEAD TAG WITH TAILWIND CONFIG & CSS AS ABOVE] -->
 <head>
-    <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0"><title>Meet Our Team | NHS Interview Success</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"><script src="https://cdn.tailwindcss.com"></script>
-    <script>tailwind.config = { theme: { extend: { colors: { navy: '#1e3a8a', teal: { 600: '#0d9488', 700: '#0f766e' }, softgray: '#f8fafc' }, fontFamily: { sans: ['Inter', 'sans-serif'] } } } }</script>
-    <style> html { scroll-behavior: smooth; } .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; } .reveal.active { opacity: 1; transform: translateY(0); } </style>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meet Our Team | Nursing Interview Coaching</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = { 
+            theme: { 
+                extend: { 
+                    colors: { 
+                        navy: '#1e3a8a', 
+                        teal: { 600: '#0d9488', 700: '#0f766e' }, 
+                        softgray: '#f8fafc' 
+                    }, 
+                    fontFamily: { sans: ['Inter', 'sans-serif'] } 
+                } 
+            } 
+        }
+    </script>
+    <style> 
+        html { scroll-behavior: smooth; } 
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; } 
+        .reveal.active { opacity: 1; transform: translateY(0); } 
+    </style>
 </head>
 <body class="bg-softgray text-gray-800 antialiased">
-    <!-- [INCLUDE NAVBAR] -->
-      <!-- Navigation -->
+    
     <nav class="bg-white shadow-sm sticky top-0 z-50">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
             <div class="flex justify-between h-20">
                 <div class="flex items-center">
-                    <a href="index.html" class="text-2xl font-bold text-navy flex items-center gap-2">
-                        <i class="fa-solid fa-heart-pulse text-teal-600"></i> NHS Interview Success
-                    </a>
+                    <a href="index.html" class="flex items-center">
+    <img 
+        src="images/logo.png" 
+        alt="Nursing Interview Coaching"
+        class="h-14 w-auto"
+    >
+</a>
                 </div>
                 <div class="hidden md:flex items-center space-x-8">
                     <a href="index.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Home</a>
                     <a href="coaching.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Coaching</a>
                     <a href="organisations.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Organisations</a>
                     <a href="pricing.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Fees</a>
-                    <a href="team.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Team</a>
+                    <a href="team.html" class="nav-link text-teal-600 font-semibold transition">Team</a>
                     <a href="contact.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Contact</a>
                     <a href="contact.html" class="bg-teal-600 text-white px-5 py-2 rounded-full hover:bg-teal-700 transition shadow-md">Book Consultation</a>
                 </div>
@@ -34,92 +57,132 @@
                 </div>
             </div>
         </div>
-        <!-- Mobile Menu -->
         <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4">
             <a href="index.html" class="block px-4 py-2 text-gray-600">Home</a>
             <a href="coaching.html" class="block px-4 py-2 text-gray-600">Coaching</a>
             <a href="organisations.html" class="block px-4 py-2 text-gray-600">Organisations</a>
             <a href="pricing.html" class="block px-4 py-2 text-gray-600">Fees</a>
-            <a href="team.html" class="block px-4 py-2 text-gray-600">Team</a>
+            <a href="team.html" class="block px-4 py-2 text-teal-600 font-semibold">Team</a>
             <a href="contact.html" class="block px-4 py-2 text-gray-600">Contact</a>
         </div>
     </nav>
 
-
-    <header class="bg-navy py-16 text-center text-white">
-        <div class="max-w-4xl mx-auto px-4 reveal">
-            <h1 class="text-4xl md:text-5xl font-bold mb-4">Meet Our Expert Coaches</h1>
-            <p class="text-xl text-blue-100">Learn from professionals who have sat on both sides of the NHS interview panel.</p>
+    <header class="bg-gradient-to-br from-teal-600 via-cyan-700 to-blue-900  py-16 text-center text-white">
+        <div class="max-w-4xl mx-auto px-4 reveal active">
+            <h1 class="text-4xl md:text-5xl font-bold mb-4">Meet Our Expert Coach</h1>
+            <p class="text-xl text-blue-100">Learn from a professional who has sat on both sides of the NHS interview panel.</p>
         </div>
     </header>
 
     <section class="py-16">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
+            
+            <div class="bg-white rounded-2xl overflow-hidden shadow-lg reveal active flex flex-col md:flex-row">
                 
-                <!-- Coach 1 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 reveal">
-                    <div class="h-48 bg-gray-200 w-full overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1594824436998-d70d9bd42403?auto=format&fit=crop&q=80&w=400" alt="Jiji Philip" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-500">
+                <div class="w-full md:w-1/3 bg-gray-50 border-r border-gray-100 p-8 flex flex-col items-center text-center">
+                    <div class="h-56 w-56 rounded-full bg-gray-200 overflow-hidden shadow-md mb-6 border-4 border-white">
+                        <img src="images/shilpa.jpg" alt="Silpa Dhaneesh" class="w-full h-full object-cover">
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-navy">Jiji Philip</h3>
-                        <p class="text-teal-600 text-sm font-semibold mb-3">Lead Interview Coach</p>
-                        <p class="text-sm text-gray-600 mb-4">15+ years NHS experience. Former Matron with extensive panel interview expertise.</p>
-                        <p class="text-xs bg-softgray inline-block px-2 py-1 rounded text-gray-500 mb-4">Specialty: Band 7 & 8a</p>
-                        <div class="border-t pt-4"><a href="#" class="text-gray-400 hover:text-navy"><i class="fa-brands fa-linkedin text-xl"></i></a></div>
+                    <h2 class="text-3xl font-bold text-navy mb-1">Silpa Dhaneesh</h2>
+                    <p class="text-teal-600 font-semibold mb-6">Executive Senior Coach & Mentor</p>
+                    
+                    <div class="flex flex-wrap justify-center gap-2 mb-8">
+                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">MSc Healthcare Management</span>
+                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">Professional Nurse Advocate</span>
+                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">Mental Health First Aider</span>
+                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">Freedom To Speak Up Guardian</span>
+                    </div>
+
+                    <div class="w-full border-t border-gray-200 pt-6 space-y-3 text-sm text-gray-700">
+                        <a href="tel:07442622755" class="flex items-center justify-center gap-3 hover:text-teal-600 transition">
+                            <i class="fa-solid fa-phone text-teal-600"></i> 07442622755
+                        </a>
+                        <a href="mailto:Silpa1712@gmail.com" class="flex items-center justify-center gap-3 hover:text-teal-600 transition break-all">
+                            <i class="fa-solid fa-envelope text-teal-600"></i> Silpa1712@gmail.com
+                        </a>
                     </div>
                 </div>
 
-                <!-- Coach 2 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 reveal delay-100">
-                    <div class="h-48 bg-gray-200 w-full overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&q=80&w=400" alt="Shikha Sharma" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-500">
+                <div class="w-full md:w-2/3 p-8 lg:p-12 space-y-10">
+                    
+                    <div>
+                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-user-doctor text-teal-600"></i> Professional Overview
+                        </h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            With 20 years of international nursing experience, I bring a proven record of leading professional practice, strengthening workforce resilience, and delivering organisation-wide improvement. I am a visionary and compassionate leader who inspires through role-modelling, evidence-based practice, and a deep commitment to continuous learning.
+                        </p>
+                        <p class="text-gray-700 leading-relaxed">
+                            As the first BAME Freedom to Speak Up Guardian at PAHT, I champion psychological safety, equity, and a culture where staff feel heard and supported. My leadership balances strategic clarity with emotional intelligence, enabling teams to thrive through change.
+                        </p>
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-navy">Shikha Sharma</h3>
-                        <p class="text-teal-600 text-sm font-semibold mb-3">Senior Career Strategist</p>
-                        <p class="text-sm text-gray-600 mb-4">NHS recruitment background, helping nurses transition from international to UK roles.</p>
-                        <p class="text-xs bg-softgray inline-block px-2 py-1 rounded text-gray-500 mb-4">Specialty: International Nurses</p>
-                        <div class="border-t pt-4"><a href="#" class="text-gray-400 hover:text-navy"><i class="fa-brands fa-linkedin text-xl"></i></a></div>
-                    </div>
-                </div>
 
-                <!-- Coach 3 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 reveal delay-200">
-                    <div class="h-48 bg-gray-200 w-full overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&q=80&w=400" alt="Victoria Andrews" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-500">
+                    <div>
+                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-graduation-cap text-teal-600"></i> Advanced Development
+                        </h3>
+                        <p class="text-gray-700 leading-relaxed mb-4">
+                            Over the last decade, I have completed advanced professional development to ensure the highest standards of care and leadership:
+                        </p>
+                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-700">
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Mentorship & ANT</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Mary Seacole Programme</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Schwartz Facilitator</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Train-the-Trainer (Difficult Conversations)</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> AAR Facilitator</li>
+                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Critical Care PG Course</li>
+                        </ul>
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-navy">Victoria Andrews</h3>
-                        <p class="text-teal-600 text-sm font-semibold mb-3">Clinical Educator</p>
-                        <p class="text-sm text-gray-600 mb-4">Expert in clinical scenario prep and internal promotion strategies within acute trusts.</p>
-                        <p class="text-xs bg-softgray inline-block px-2 py-1 rounded text-gray-500 mb-4">Specialty: Band 5 to 6</p>
-                        <div class="border-t pt-4"><a href="#" class="text-gray-400 hover:text-navy"><i class="fa-brands fa-linkedin text-xl"></i></a></div>
-                    </div>
-                </div>
 
-                <!-- Coach 4 -->
-                <div class="bg-white rounded-2xl overflow-hidden shadow-sm hover:shadow-xl transition transform hover:-translate-y-2 reveal delay-300">
-                    <div class="h-48 bg-gray-200 w-full overflow-hidden">
-                        <img src="https://images.unsplash.com/photo-1551836022-d5d88e9218df?auto=format&fit=crop&q=80&w=400" alt="Caroline Hockett" class="w-full h-full object-cover grayscale hover:grayscale-0 transition duration-500">
+                    <div>
+                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-briefcase text-teal-600"></i> High-Impact Programmes
+                        </h3>
+                        <p class="text-gray-700 leading-relaxed mb-6">
+                            I have led multiple QI projects and major service-improvement programmes, including launching the Professional Advocacy Service for Nursing and Midwifery, and expanding it to AHPs—making PAHT one of the first organisations nationally to achieve this. I also developed the Preceptorship Programme for Newly Qualified Professional Advocates and contributed to the 2026 national Professional Advocacy Book.
+                        </p>
+                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
+                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
+                                <h4 class="font-bold text-navy mb-2">Career Workshops for NMAHPs</h4>
+                                <p class="text-sm text-gray-600">Full-day development sessions focused on career pathways, succession planning, interview skills, and applications.</p>
+                            </div>
+                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
+                                <h4 class="font-bold text-navy mb-2">RCS for All</h4>
+                                <p class="text-sm text-gray-600">A Trust-wide model offering annual restorative clinical supervision for all NMAHPs (pilot completing October 2026).</p>
+                            </div>
+                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
+                                <h4 class="font-bold text-navy mb-2">Five-Step Support Pathways</h4>
+                                <p class="text-sm text-gray-600">Structured, comprehensive onboarding processes designed for newly recruited and pre-registered practitioners.</p>
+                            </div>
+                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
+                                <h4 class="font-bold text-navy mb-2">Resilience Through Reflection</h4>
+                                <p class="text-sm text-gray-600">Dedicated one-hour reflective resilience-building sessions deployed successfully across the Trust.</p>
+                            </div>
+                        </div>
                     </div>
-                    <div class="p-6">
-                        <h3 class="text-xl font-bold text-navy">Caroline Hockett</h3>
-                        <p class="text-teal-600 text-sm font-semibold mb-3">Leadership Coach</p>
-                        <p class="text-sm text-gray-600 mb-4">Extensive background in workforce development and resilience coaching for managers.</p>
-                        <p class="text-xs bg-softgray inline-block px-2 py-1 rounded text-gray-500 mb-4">Specialty: Management</p>
-                        <div class="border-t pt-4"><a href="#" class="text-gray-400 hover:text-navy"><i class="fa-brands fa-linkedin text-xl"></i></a></div>
-                    </div>
-                </div>
 
+                    <div>
+                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
+                            <i class="fa-solid fa-eye text-teal-600"></i> Vision & Research
+                        </h3>
+                        <div class="space-y-4 text-gray-700 leading-relaxed">
+                            <p>
+                                <strong class="text-navy">Research Impact:</strong> My research on restorative clinical supervision for newly recruited nurses demonstrated clear improvements in resilience and retention, reinforcing the immense value of embedding RCS as a core professional practice.
+                            </p>
+                            <p>
+                                <strong class="text-navy">Future Vision:</strong> My vision is to bring all Speak Up and professional practice functions under a unified leadership model. This strategy aims to strengthen staff wellbeing, enhance quality, and drive continuous improvement through regular RCS, QI collaboration, and strong partnerships with PACE, PDT, and Shared Governance.
+                            </p>
+                        </div>
+                    </div>
+
+                </div>
             </div>
+
         </div>
     </section>
 
-    <!-- Mission Statement -->
     <section class="py-20 bg-teal-600 text-white text-center">
-        <div class="max-w-4xl mx-auto px-4 reveal">
+        <div class="max-w-4xl mx-auto px-4 reveal active">
             <i class="fa-solid fa-bullseye text-4xl mb-6 opacity-80"></i>
             <h2 class="text-3xl md:text-4xl font-light italic leading-relaxed">
                 "Our mission is to empower NHS professionals at every stage of their career journey, instilling confidence and achieving excellence."
@@ -127,12 +190,17 @@
         </div>
     </section>
 
-    <!-- [INCLUDE FOOTER & SCRIPTS] -->
-      <!-- Footer -->
     <footer class="bg-gray-900 text-gray-300 py-12">
         <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
             <div>
-                <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2"><i class="fa-solid fa-heart-pulse text-teal-500"></i> NHS Interview Success</h4>
+                 <a href="index.html" class="flex items-center">
+    <img 
+        src="images/logo.png" 
+        alt="Nursing Interview Coaching"
+        class="h-14 w-auto mb-4"
+    >
+</a>
+                <!-- <h4 class="text-white text-lg font-bold mb-4 flex items-center gap-2"><i class="fa-solid fa-heart-pulse text-teal-500"></i> Nursing Interview Coaching</h4> -->
                 <p class="text-sm opacity-80">Helping You Secure Your Dream Role in the NHS through expert coaching.</p>
             </div>
             <div>
@@ -148,7 +216,7 @@
                 <h4 class="text-white font-semibold mb-4">Contact</h4>
                 <ul class="space-y-2 text-sm">
                     <li><i class="fa-brands fa-whatsapp text-teal-500 mr-2"></i> +44 7442 622755</li>
-                    <li><i class="fa-regular fa-envelope text-teal-500 mr-2"></i> hello@nhsinterviewsuccess.co.uk</li>
+                    <li><i class="fa-regular fa-envelope text-teal-500 mr-2"></i> Silpa1712@gmail.com</li>
                 </ul>
             </div>
             <div>
@@ -161,9 +229,25 @@
             </div>
         </div>
         <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm opacity-60">
-            &copy; 2026 NHS Interview Success. All rights reserved.
+            &copy; 2026 Nursing Interview Coaching. All rights reserved.
         </div>
     </footer>
-    <script src="js/main.js"></script>
+    <script>
+        // Simple script to handle mobile menu toggle and reveal animations
+        document.addEventListener('DOMContentLoaded', () => {
+            const btn = document.getElementById('mobile-menu-btn');
+            const menu = document.getElementById('mobile-menu');
+            
+            btn.addEventListener('click', () => {
+                menu.classList.toggle('hidden');
+            });
+
+            // Trigger reveal animations on load since they are in view
+            const reveals = document.querySelectorAll('.reveal');
+            reveals.forEach(reveal => {
+                reveal.classList.add('active');
+            });
+        });
+    </script>
 </body>
 </html>
