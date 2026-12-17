@@ -1,248 +1,176 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <link rel="icon" href="images/weblogo.png" type="image/x-icon">
-    <title>Meet Silpa Dhaneesh | Executive Senior Coach and Mentor</title>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    <script src="https://cdn.tailwindcss.com"></script>
-    <script>
-        tailwind.config = { 
-            theme: { 
-                extend: { 
-                    colors: { 
-                        navy: '#1e3a8a', 
-                        teal: { 600: '#0d9488', 700: '#0f766e' }, 
-                        softgray: '#f8fafc' 
-                    }, 
-                    fontFamily: { sans: ['Inter', 'sans-serif'] } 
-                } 
-            } 
-        }
-    </script>
-    <style> 
-        html { scroll-behavior: smooth; } 
-        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.6s ease-out; } 
-        .reveal.active { opacity: 1; transform: translateY(0); } 
-    </style>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="images/weblogo.png" type="image/x-icon">
+<title>Our Team | Nursing Interview Coaching</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={theme:{extend:{colors:{navy:'#1e3a8a',teal:{600:'#0d9488',700:'#0f766e'},softgray:'#f8fafc'},fontFamily:{sans:['Inter','sans-serif']}}}};</script>
 </head>
 <body class="bg-softgray text-gray-800 antialiased">
-    
-    <nav class="bg-white shadow-sm sticky top-0 z-50">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div class="flex justify-between h-20">
-                <div class="flex items-center">
-                    <a href="index.html" class="flex items-center">
-    <img 
-        src="images/logo.png" 
-        alt="Nursing Interview Coaching"
-        class="h-14 w-auto"
-    >
-</a>
-                </div>
-                <div class="hidden md:flex items-center space-x-8">
-                    <a href="index.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Home</a>
-                    <a href="coaching.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Coaching</a>
-                    <a href="organisations.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Organisations</a>
-                    <a href="pricing.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Fees</a>
-                    <a href="team.html" class="nav-link text-teal-600 font-semibold transition">Team</a>
-                    <a href="contact.html" class="nav-link text-gray-600 hover:text-teal-600 transition">Contact</a>
-                    <a href="contact.html" class="bg-teal-600 text-white px-5 py-2 rounded-full hover:bg-teal-700 transition shadow-md">Book Consultation</a>
-                </div>
-                <div class="flex items-center md:hidden">
-                    <button id="mobile-menu-btn" class="text-gray-600 hover:text-navy focus:outline-none">
-                        <i class="fa-solid fa-bars text-2xl"></i>
-                    </button>
-                </div>
-            </div>
+
+<nav class="bg-white shadow-sm sticky top-0 z-50">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="flex justify-between h-20">
+      <a href="index.html" class="flex items-center"><img src="images/logo.png" alt="Nursing Interview Coaching" class="h-14 w-auto"></a>
+      <div class="hidden lg:flex items-center gap-6 text-sm font-medium">
+        <a href="index.html" class="text-gray-600 hover:text-teal-600">Home</a>
+        <a href="coaching.html" class="text-gray-600 hover:text-teal-600">Coaching</a>
+        <a href="career-development.html" class="text-gray-600 hover:text-teal-600">Career Development</a>
+        <a href="grievance-support.html" class="text-gray-600 hover:text-teal-600">Grievance Support</a>
+        <a href="organisations.html" class="text-gray-600 hover:text-teal-600">Organisations</a>
+        <a href="pricing.html" class="text-gray-600 hover:text-teal-600">Fees</a>
+        <a href="team.html" class="text-teal-600 font-semibold">Team</a>
+        <a href="contact.html" class="text-gray-600 hover:text-teal-600">Contact</a>
+        <a href="contact.html" class="bg-teal-600 text-white px-5 py-2 rounded-full hover:bg-teal-700">Book Consultation</a>
+      </div>
+      <button id="mobile-menu-btn" class="lg:hidden text-gray-600" aria-label="Open navigation"><i class="fa-solid fa-bars text-2xl"></i></button>
+    </div>
+  </div>
+  <div id="mobile-menu" class="hidden lg:hidden bg-white border-t border-gray-100 pb-4">
+    <a href="index.html" class="block px-4 py-2 text-gray-600">Home</a>
+    <a href="coaching.html" class="block px-4 py-2 text-gray-600">Coaching</a>
+    <a href="career-development.html" class="block px-4 py-2 text-gray-600">Career Development</a>
+    <a href="grievance-support.html" class="block px-4 py-2 text-gray-600">Grievance Support</a>
+    <a href="organisations.html" class="block px-4 py-2 text-gray-600">Organisations</a>
+    <a href="pricing.html" class="block px-4 py-2 text-gray-600">Fees</a>
+    <a href="team.html" class="block px-4 py-2 text-teal-600 font-semibold">Team</a>
+    <a href="contact.html" class="block px-4 py-2 text-gray-600">Contact</a>
+  </div>
+</nav>
+
+<header class="bg-gradient-to-br from-teal-600 via-cyan-700 to-blue-900 py-14 text-white">
+  <div class="max-w-5xl mx-auto px-4"><a href="team.html" class="text-sm text-blue-100 hover:text-white"><i class="fa-solid fa-arrow-left mr-2"></i>Back to Our Team</a>
+  <h1 class="text-3xl md:text-5xl font-bold mt-5 mb-3">Our Team</h1><p class="text-lg md:text-xl text-blue-100">Meet our healthcare coaches, educators and leadership mentors</p></div>
+</header>
+
+<main>
+<section class="py-14 md:py-20">
+  <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+    <div class="max-w-3xl mx-auto text-center mb-12">
+      <p class="text-teal-700 font-bold uppercase tracking-widest text-sm mb-3">Meet the people behind your progress</p>
+      <h2 class="text-3xl md:text-4xl font-bold text-navy mb-4">Our Coaching Team</h2>
+      <p class="text-gray-600 leading-relaxed">A multidisciplinary team of experienced healthcare professionals, educators and leadership coaches. Explore each profile to learn more about their experience, approach and areas of expertise.</p>
+    </div>
+    <div class="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-8">
+      
+    <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+      <div class="h-64 bg-slate-100 overflow-hidden">
+        <img src="images/profile/silpa-dhaneesh.jpeg" alt="Portrait of Silpa Dhaneesh" class="w-full h-full object-cover"
+             onerror="this.style.display='none'; this.parentElement.classList.add('flex','items-center','justify-center'); this.parentElement.innerHTML='<div class=&quot;text-center text-slate-400 p-6&quot;><i class=&quot;fa-regular fa-image text-4xl mb-3&quot;></i><p class=&quot;text-sm&quot;>Add portrait at<br>images/profile/silpa-dhaneesh.jpeg</p></div>';">
+      </div>
+      <div class="p-6 flex flex-col flex-1">
+        <p class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">Healthcare leadership • Career development • Professional advocacy</p>
+        <h2 class="text-2xl font-bold text-navy mb-2">Silpa Dhaneesh</h2>
+        <p class="text-sm font-semibold text-gray-600 mb-4">Certified ILM Executive Senior Coach and Mentor</p>
+        <p class="text-gray-600 leading-relaxed text-sm flex-1">Over 20 years of nursing and leadership experience, supporting professional practice, workforce resilience and organisation-wide improvement.</p>
+        
+        <div class="mt-4 flex items-center justify-center gap-3 rounded-xl border border-amber-200 bg-amber-50 p-3">
+          <img src="images/profile/silpa-ilm-badge.png" alt="Silpa Dhaneesh certification badge" class="h-16 w-16 object-contain"
+               onerror="this.style.display='none'; this.nextElementSibling.style.display='block';">
+          <span class="hidden text-xs font-semibold text-amber-800">Certification badge image: images/profile/silpa-ilm-badge.png</span>
+          <span class="text-left text-xs font-semibold text-amber-900">Certified ILM Executive Senior Coach and Mentor</span>
         </div>
-        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-100 pb-4">
-            <a href="index.html" class="block px-4 py-2 text-gray-600">Home</a>
-            <a href="coaching.html" class="block px-4 py-2 text-gray-600">Coaching</a>
-            <a href="organisations.html" class="block px-4 py-2 text-gray-600">Organisations</a>
-            <a href="pricing.html" class="block px-4 py-2 text-gray-600">Fees</a>
-            <a href="team.html" class="block px-4 py-2 text-teal-600 font-semibold">Team</a>
-            <a href="contact.html" class="block px-4 py-2 text-gray-600">Contact</a>
-        </div>
-    </nav>
+        <a href="silpa-dhaneesh.html" class="inline-flex items-center justify-center gap-2 mt-6 bg-teal-600 text-white font-semibold px-5 py-3 rounded-lg hover:bg-teal-700 transition">
+          Read Full Profile <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+    <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+      <div class="h-64 bg-slate-100 overflow-hidden">
+        <img src="images/profile/susan-lord.jpeg" alt="Portrait of Susan Lord" class="w-full h-full object-cover"
+             onerror="this.style.display='none'; this.parentElement.classList.add('flex','items-center','justify-center'); this.parentElement.innerHTML='<div class=&quot;text-center text-slate-400 p-6&quot;><i class=&quot;fa-regular fa-image text-4xl mb-3&quot;></i><p class=&quot;text-sm&quot;>Add portrait at<br>images/profile/susan-lord.jpeg</p></div>';">
+      </div>
+      <div class="p-6 flex flex-col flex-1">
+        <p class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">The Princess Alexandra Hospital NHS Trust</p>
+        <h2 class="text-2xl font-bold text-navy mb-2">Susan Lord</h2>
+        <p class="text-sm font-semibold text-gray-600 mb-4">Senior Coach and Mentor | Practice Development Nurse, Theatres</p>
+        <p class="text-gray-600 leading-relaxed text-sm flex-1">A healthcare leader, educator, coach and mentor with over 42 years of nursing experience and 26 years of coaching and mentoring expertise.</p>
+        
+        <a href="susan-lord.html" class="inline-flex items-center justify-center gap-2 mt-6 bg-teal-600 text-white font-semibold px-5 py-3 rounded-lg hover:bg-teal-700 transition">
+          Read Full Profile <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+    <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+      <div class="h-64 bg-slate-100 overflow-hidden">
+        <img src="images/profile/anna-mae-maglinte.jpeg" alt="Portrait of Anna Mae Maglinte, MSc" class="w-full h-full object-cover"
+             onerror="this.style.display='none'; this.parentElement.classList.add('flex','items-center','justify-center'); this.parentElement.innerHTML='<div class=&quot;text-center text-slate-400 p-6&quot;><i class=&quot;fa-regular fa-image text-4xl mb-3&quot;></i><p class=&quot;text-sm&quot;>Add portrait at<br>images/profile/anna-mae-maglinte.jpeg</p></div>';">
+      </div>
+      <div class="p-6 flex flex-col flex-1">
+        <p class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">Professional Nurse Advocate</p>
+        <h2 class="text-2xl font-bold text-navy mb-2">Anna Mae Maglinte, MSc</h2>
+        <p class="text-sm font-semibold text-gray-600 mb-4">Nursing Career Coach | Clinical Education Specialist | Nursing Leadership Mentor</p>
+        <p class="text-gray-600 leading-relaxed text-sm flex-1">A nursing leader with 16 years of combined experience across clinical education, critical care, professional development and healthcare leadership.</p>
+        
+        <a href="anna-mae-maglinte.html" class="inline-flex items-center justify-center gap-2 mt-6 bg-teal-600 text-white font-semibold px-5 py-3 rounded-lg hover:bg-teal-700 transition">
+          Read Full Profile <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+    <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+      <div class="h-64 bg-slate-100 overflow-hidden">
+        <img src="images/profile/shikha-sharma.jpeg" alt="Portrait of Shikha Sharma, MSc" class="w-full h-full object-cover"
+             onerror="this.style.display='none'; this.parentElement.classList.add('flex','items-center','justify-center'); this.parentElement.innerHTML='<div class=&quot;text-center text-slate-400 p-6&quot;><i class=&quot;fa-regular fa-image text-4xl mb-3&quot;></i><p class=&quot;text-sm&quot;>Add portrait at<br>images/profile/shikha-sharma.jpeg</p></div>';">
+      </div>
+      <div class="p-6 flex flex-col flex-1">
+        <p class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">Former Army Captain | Healthcare Executive</p>
+        <h2 class="text-2xl font-bold text-navy mb-2">Shikha Sharma, MSc</h2>
+        <p class="text-sm font-semibold text-gray-600 mb-4">Executive Leadership Coach | Strategic Workforce Transformation Leader</p>
+        <p class="text-gray-600 leading-relaxed text-sm flex-1">A senior NHS executive with 16+ years of experience leading workforce development, coaching leaders and influencing system-wide change.</p>
+        
+        <a href="shikha-sharma.html" class="inline-flex items-center justify-center gap-2 mt-6 bg-teal-600 text-white font-semibold px-5 py-3 rounded-lg hover:bg-teal-700 transition">
+          Read Full Profile <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+    <article class="bg-white rounded-2xl shadow-sm hover:shadow-xl transition overflow-hidden flex flex-col">
+      <div class="h-64 bg-slate-100 overflow-hidden">
+        <img src="images/profile/kristle-bravo.jpeg" alt="Portrait of Kristle Bravo, MSc" class="w-full h-full object-cover"
+             onerror="this.style.display='none'; this.parentElement.classList.add('flex','items-center','justify-center'); this.parentElement.innerHTML='<div class=&quot;text-center text-slate-400 p-6&quot;><i class=&quot;fa-regular fa-image text-4xl mb-3&quot;></i><p class=&quot;text-sm&quot;>Add portrait at<br>images/profile/kristle-bravo.jpeg</p></div>';">
+      </div>
+      <div class="p-6 flex flex-col flex-1">
+        <p class="text-xs font-bold uppercase tracking-wider text-teal-700 mb-2">Masters in Interprofessional Healthcare Simulation</p>
+        <h2 class="text-2xl font-bold text-navy mb-2">Kristle Bravo, MSc</h2>
+        <p class="text-sm font-semibold text-gray-600 mb-4">International Nurse Educator | Professional Nurse Advocate</p>
+        <p class="text-gray-600 leading-relaxed text-sm flex-1">An award-winning Nurse Educator and clinical leader with experience in NHS nursing leadership, clinical education and workforce development.</p>
+        
+        <a href="kristle-bravo.html" class="inline-flex items-center justify-center gap-2 mt-6 bg-teal-600 text-white font-semibold px-5 py-3 rounded-lg hover:bg-teal-700 transition">
+          Read Full Profile <i class="fa-solid fa-arrow-right"></i>
+        </a>
+      </div>
+    </article>
+    </div>
+  </div>
+</section>
+<section class="bg-white py-14">
+  <div class="max-w-4xl mx-auto px-4 text-center">
+    <h2 class="text-2xl md:text-3xl font-bold text-navy mb-3">Find the right support for your next step</h2>
+    <p class="text-gray-600 mb-6">Whether you are preparing for an interview, developing your leadership skills or planning your next career move, our team is here to help.</p>
+    <a href="contact.html" class="inline-flex items-center gap-2 bg-teal-600 text-white px-7 py-3 rounded-full font-semibold hover:bg-teal-700">Talk to Our Team <i class="fa-solid fa-arrow-right"></i></a>
+  </div>
+</section>
+</main>
 
-    <header class="bg-gradient-to-br from-teal-600 via-cyan-700 to-blue-900  py-16 text-center text-white">
-        <div class="max-w-4xl mx-auto px-4 reveal active">
-            <h1 class="text-4xl md:text-5xl font-bold mb-4">Meet Our Expert Coach</h1>
-            <p class="text-xl text-blue-100">Learn from a professional with over 20 years of nursing and leadership experience.</p>
-        </div>
-    </header>
 
-    <section class="py-16">
-        <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-            
-            <div class="bg-white rounded-2xl overflow-hidden shadow-lg reveal active flex flex-col md:flex-row">
-                
-                <div class="w-full md:w-1/3 bg-gray-50 border-r border-gray-100 p-8 flex flex-col items-center text-center">
-                    <div class="h-56 w-56 rounded-full bg-gray-200 overflow-hidden shadow-md mb-6 border-4 border-white">
-                        <img src="images/shilpa.jpeg" alt="Silpa Dhaneesh" class="w-full h-full object-cover">
-                    </div>
-                    <h2 class="text-3xl font-bold text-navy mb-1">Silpa Dhaneesh</h2>
-                    <p class="text-teal-600 font-semibold mb-6">Executive Senior Coach and Mentor</p>
-                    
-                    <div class="flex flex-wrap justify-center gap-2 mb-8">
-                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">MSc Healthcare Management</span>
-                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">Professional Nurse Advocate</span>
-                        <span class="bg-blue-100 text-navy text-xs px-3 py-1 rounded-full font-medium">Freedom To Speak UP Guardian</span>
-                    </div>
+<footer class="bg-gray-900 text-gray-300 py-10 mt-16">
+  <div class="max-w-7xl mx-auto px-4 grid grid-cols-1 md:grid-cols-3 gap-8">
+    <div><a href="index.html"><img src="images/logo.png" alt="Nursing Interview Coaching" class="h-14 w-auto mb-4"></a>
+      <p class="text-sm opacity-80">Helping you progress in your healthcare career through expert coaching and development.</p></div>
+    <div><h3 class="text-white font-semibold mb-3">Quick Links</h3>
+      <div class="space-y-2 text-sm"><p><a href="coaching.html" class="hover:text-teal-400">Career Coaching</a></p><p><a href="team.html" class="hover:text-teal-400">Our Team</a></p><p><a href="pricing.html" class="hover:text-teal-400">Fees</a></p><p><a href="contact.html" class="hover:text-teal-400">Contact</a></p></div></div>
+    <div><h3 class="text-white font-semibold mb-3">Contact</h3><p class="text-sm">+447345992952</p><p class="text-sm break-all">Nursingtrainingcoaching2026@gmail.com</p></div>
+  </div>
+  <div class="border-t border-gray-800 mt-8 pt-6 text-center text-xs opacity-60">&copy; 2026 Nursing Interview Coaching. All rights reserved.</div>
+</footer>
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  const button = document.getElementById('mobile-menu-btn');
+  const menu = document.getElementById('mobile-menu');
+  if (button && menu) button.addEventListener('click', () => menu.classList.toggle('hidden'));
+});
+</script>
 
-                    <div class="w-full border-t border-gray-200 pt-6 space-y-3 text-sm text-gray-700">
-                        <a href="tel:+447345992952" class="flex items-center justify-center gap-3 hover:text-teal-600 transition">
-                            <i class="fa-solid fa-phone text-teal-600"></i> +447345992952
-                        </a>
-                        <a href="mailto:Nursingtrainingcoaching2026@gmail.com" class="flex items-center justify-center gap-3 hover:text-teal-600 transition break-all text-xs">
-                            <i class="fa-solid fa-envelope text-teal-600"></i> Nursingtrainingcoaching2026@gmail.com
-                        </a>
-                    </div>
-                </div>
-
-                <div class="w-full md:w-2/3 p-8 lg:p-12 space-y-10">
-                    
-                    <div>
-                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-user-doctor text-teal-600"></i> Professional Overview
-                        </h3>
-                        <p class="text-gray-700 leading-relaxed mb-4">
-                            With over 20 years of nursing and leadership experience, I bring a distinguished record of advancing professional practice, strengthening workforce resilience, and driving organisation-wide improvement. My career has been defined by a commitment to empowering others—through evidence-based practice, compassionate leadership, and a deep belief in the transformative power of reflective learning.
-                        </p>
-                        <p class="text-gray-700 leading-relaxed">
-                            As a visionary and values-driven leader, I inspire through role modelling, strategic clarity, and emotional intelligence. I have successfully led multiple quality improvement programmes and major service redesign initiatives, including the development of a robust, multilayered career coaching pathway for nurses, midwives, and AHPs.
-                        </p>
-                    </div>
-
-                    <div>
-                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-graduation-cap text-teal-600"></i> Coaching & Development
-                        </h3>
-                        <p class="text-gray-700 leading-relaxed mb-4">
-                            Over the years, I have delivered numerous workshops and supported more than 500 individuals to achieve their career aspirations. My services include:
-                        </p>
-                        <ul class="grid grid-cols-1 sm:grid-cols-2 gap-2 text-sm text-gray-700">
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Career Pathway Planning</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Succession Planning</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Interview Preparation</li>
-                            <li class="flex items-center gap-2"><i class="fa-solid fa-check text-teal-600"></i> Application Excellence</li>
-                        </ul>
-                    </div>
-
-                    <div>
-                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-briefcase text-teal-600"></i> One-to-One Coaching
-                        </h3>
-                        <p class="text-gray-700 leading-relaxed mb-6">
-                            While my workshops provide structured development, my individual coaching offers a far more personalised, in-depth, and transformative experience. It is a confidential, supportive, and empowering partnership designed to unlock clarity, confidence, and long-term success.
-                        </p>
-                        <div class="grid grid-cols-1 lg:grid-cols-2 gap-5">
-                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
-                                <h4 class="font-bold text-navy mb-2">Bespoke Career Development</h4>
-                                <p class="text-sm text-gray-600">Tailored guidance on career clarity, progression pathways, and strategic decision-making.</p>
-                            </div>
-                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
-                                <h4 class="font-bold text-navy mb-2">Reflective Coaching</h4>
-                                <p class="text-sm text-gray-600">Space to explore challenges, patterns, and opportunities with psychological safety and compassionate challenge.</p>
-                            </div>
-                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
-                                <h4 class="font-bold text-navy mb-2">Life Coaching for Balance</h4>
-                                <p class="text-sm text-gray-600">Supporting individuals to align personal values, wellbeing, and long-term aspirations.</p>
-                            </div>
-                            <div class="bg-softgray p-5 rounded-xl border-l-4 border-teal-600 hover:shadow-md transition">
-                                <h4 class="font-bold text-navy mb-2">Confidential Transitions</h4>
-                                <p class="text-sm text-gray-600">Supporting clients navigating new roles, leadership responsibilities, or career changes.</p>
-                            </div>
-                        </div>
-                    </div>
-
-                    <div>
-                        <h3 class="text-2xl font-bold text-navy mb-4 border-b border-gray-100 pb-2 flex items-center gap-2">
-                            <i class="fa-solid fa-eye text-teal-600"></i> Research & Advocacy
-                        </h3>
-                        <div class="space-y-4 text-gray-700 leading-relaxed">
-                            <p>
-                                <strong class="text-navy">Professional Advocacy:</strong> As a Professional Advocate, I deliver restorative and reflective sessions for individuals and teams, creating psychologically safe spaces that enhance resilience, emotional wellbeing, and professional identity.
-                            </p>
-                            <p>
-                                <strong class="text-navy">Research Impact:</strong> My research on restorative clinical supervision (RCS) for newly recruited nurses demonstrated measurable improvements in resilience, confidence, and retention. This reinforces my belief that career development and emotional resilience are equally critical pillars of long-term workforce sustainability.
-                            </p>
-                        </div>
-                    </div>
-
-                </div>
-            </div>
-
-        </div>
-    </section>
-
-    <section class="py-20 bg-teal-600 text-white text-center">
-        <div class="max-w-4xl mx-auto px-4 reveal active">
-            <i class="fa-solid fa-bullseye text-4xl mb-6 opacity-80"></i>
-            <h2 class="text-3xl md:text-4xl font-light italic leading-relaxed">
-                "I am deeply passionate about supporting individuals at every stage of their journey—whether they are exploring new opportunities, navigating transitions, or seeking clarity and confidence in their next steps."
-            </h2>
-        </div>
-    </section>
-
-    <footer class="bg-gray-900 text-gray-300 py-12">
-        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-4 gap-8">
-            <div>
-                 <a href="index.html" class="flex items-center">
-    <img 
-        src="images/logo.png" 
-        alt="Nursing Interview Coaching"
-        class="h-14 w-auto mb-4"
-    >
-</a>
-                <p class="text-sm opacity-80">Helping You Secure Your Dream Role in the NHS through expert coaching.</p>
-            </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4">Quick Links</h4>
-                <ul class="space-y-2 text-sm">
-                    <li><a href="coaching.html" class="hover:text-teal-400 transition">Career Coaching</a></li>
-                    <li><a href="organisations.html" class="hover:text-teal-400 transition">Organisations</a></li>
-                    <li><a href="pricing.html" class="hover:text-teal-400 transition">Pricing</a></li>
-                    <li><a href="team.html" class="hover:text-teal-400 transition">Our Team</a></li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4">Contact</h4>
-                <ul class="space-y-2 text-xs">
-                    <li><i class="fa-brands fa-whatsapp text-teal-500 mr-2"></i> +447345992952</li>
-                    <li><i class="fa-regular fa-envelope text-teal-500 mr-2"></i> Nursingtrainingcoaching2026@gmail.com</li>
-                </ul>
-            </div>
-            <div>
-                <h4 class="text-white font-semibold mb-4">Follow Us</h4>
-                <div class="flex space-x-4">
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-linkedin-in"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-facebook-f"></i></a>
-                    <a href="#" class="w-10 h-10 rounded-full bg-gray-800 flex items-center justify-center hover:bg-teal-600 transition"><i class="fa-brands fa-instagram"></i></a>
-                </div>
-            </div>
-        </div>
-        <div class="border-t border-gray-800 mt-12 pt-8 text-center text-sm opacity-60">
-            &copy; 2026 Nursing Interview Coaching. All rights reserved.
-        </div>
-    </footer>
-    <script>
-        document.addEventListener('DOMContentLoaded', () => {
-            const btn = document.getElementById('mobile-menu-btn');
-            const menu = document.getElementById('mobile-menu');
-            
-            btn.addEventListener('click', () => {
-                menu.classList.toggle('hidden');
-            });
-
-            const reveals = document.querySelectorAll('.reveal');
-            reveals.forEach(reveal => {
-                reveal.classList.add('active');
-            });
-        });
-    </script>
-</body>
-</html>
+</body></html>
